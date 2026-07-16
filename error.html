@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Coming Soon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    color:#fff;
+
+    background:
+        radial-gradient(circle at top left,#3058ff33,transparent 35%),
+        radial-gradient(circle at bottom right,#00d4ff22,transparent 35%),
+        linear-gradient(135deg,#0f172a,#111827,#0b1120);
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at 20% 25%,rgba(76,123,188,.15),transparent 30%),
+        radial-gradient(circle at 80% 75%,rgba(0,212,255,.12),transparent 30%);
+    filter:blur(60px);
+    pointer-events:none;
+}
+
+.card{
+    position:relative;
+    width:min(90%,650px);
+    padding:45px 40px;
+    text-align:center;
+
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.45),
+        0 0 30px rgba(0,140,255,.08);
+
+    overflow:hidden;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(circle at top left,
+        rgba(76,123,188,.15),
+        transparent 45%);
+    pointer-events:none;
+}
+
+.icon{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:2.4rem;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:1.05rem;
+    max-width:520px;
+    margin:auto;
+}
+
+.badge{
+    display:inline-block;
+    margin-top:28px;
+    padding:10px 20px;
+
+    border-radius:999px;
+
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:#fff;
+    font-weight:600;
+    letter-spacing:.5px;
+
+    box-shadow:0 8px 25px rgba(79,70,229,.35);
+}
+
+.footer{
+    margin-top:30px;
+    font-size:.9rem;
+    color:#94a3b8;
+}
+
+@media(max-width:600px){
+    .card{
+        padding:35px 25px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    .icon{
+        font-size:56px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="icon">🚧</div>
+
+    <h1>Page Not Hosted Yet</h1>
+
+    <p>
+        This page is currently unavailable because it hasn't been deployed yet.
+        It will be published soon and become accessible once hosting is complete.
+    </p>
+
+    <div class="badge">
+        Coming Soon
+    </div>
+
+    <div class="footer">
+        Thanks for your patience.
+    </div>
+
+</div>
+
+</body>
+</html>
